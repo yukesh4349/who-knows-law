@@ -1,0 +1,7 @@
+{
+  "name": "Who Knows Law - Futuristic AI Legal Platform",
+  "description": "A cutting-edge legal-tech platform providing AI-powered guidance for the public and advanced diagnostic tools for legal professionals.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
